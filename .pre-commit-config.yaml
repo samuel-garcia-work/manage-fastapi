@@ -28,7 +28,6 @@ repos:
         name: mypy
         entry: mypy
         language: system
-        exclude: ^(?!manage_fastapi/)
         types: [python]
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v3.3.0
